@@ -46,5 +46,11 @@
     "distanceKm": 5.28,
     "durationSeconds": 1890,
     "effort": 5.0
+  },
+  {
+    "date": "2026-12-03",
+    "distanceKm": 6.04,
+    "durationSeconds": 2205,
+    "effort": 6.0
   }
 ]

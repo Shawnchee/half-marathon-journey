@@ -17,7 +17,7 @@ Football is paused. The current plan uses three easy runs with at least one non-
 ### The work so far
 
 <!-- STATS:START -->
-**26.6 km logged · 8 completed runs · Last entry: 2026-11-28**
+**32.7 km logged · 9 completed runs · Last entry: 2026-12-03**
 
 | Date | Distance | Pace | Duration | Effort |
 | :--- | ---: | ---: | ---: | ---: |
@@ -29,6 +29,7 @@ Football is paused. The current plan uses three easy runs with at least one non-
 | 2026-11-11 | 2.7 km | 7:14 min/km | 19:32 | 3.0/10 |
 | 2026-11-24 | 5.0 km | 5:45 min/km | 28:45 | 8.0/10 |
 | 2026-11-28 | 5.3 km | 5:58 min/km | 31:30 | 5.0/10 |
+| 2026-12-03 | 6.0 km | 6:05 min/km | 36:45 | 6.0/10 |
 <!-- STATS:END -->
 
 Pace is calculated from distance and duration, rounded to the nearest second per kilometre. The starting run was supplied as 3.0 km, 6:46 min/km, 20:18, effort 4/10. Calendar time passing does not establish further training or a completed race.
