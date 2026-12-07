@@ -223,3 +223,14 @@ The period calculations live in `assets/trends.js`. Verify date boundaries, leap
 Earlier versions accommodated football with two priority runs and an optional third. On 26 October, football was paused and that draft was replaced by the three-run progression and evidence review linked above. The TikTok carousel was reviewed previously; its advanced workload was not copied. No new completed run was supplied or added.
 
 The subsequent clarification that 3 km was chosen rather than limiting supersedes the earlier cautious 4.8 km peak. The new three-run schedule peaks at 23–27 km/week and a conditional 12–14 km long run. No additional performance has been logged; the reference to feeling comfortable around 6:30/km is qualitative context, not a new timed run.
+
+
+## Race-week update · 7 December 2026
+
+The December 4 and 5 runs are logged from the supplied facts. December 4: 5.43 km at 6:39/km, effort 4/10, calculated duration 36:07. December 5: 10 km at 6:38/km, effort 6/10, calculated duration 1:06:20. These source distances are retained exactly even where cards round their display.
+
+The final-week update overrides the earlier targets: rest December 7 and 9; optional 3–4 km conversational running on December 8 if recovered; optional 2–3 km easy on December 10; rest December 11–12; December 13 race only if ready. All non-race running is relaxed, roughly effort 2–3/10; no need to force a numeric pace. Skip a run if not recovered. No 15–20 km rehearsal, fast sessions, football or heavy leg training this week. Gentle walks are optional if comfortable; prioritise regular sleep and normal familiar meals.
+
+This is a recovery proposal, not clearance for 21.1 km or confirmation of a time goal. A 10 km training run does not prove sustaining the goal over the full race. Pain or altered gait warrants stopping and reassessment. The event date is unchanged.
+
+Rationale: [NYRR half-marathon taper guidance](https://prod.nyrr.org/news/2024/02/15/half-marathon-training-faqs) recommends reducing training before the event. The [prospective running-load study](https://bjsm.bmj.com/content/59/17/1203) associates abrupt single-outing distance increases with greater overuse-injury risk; it does not define a universally safe percentage. A 15–20 km outing would be 50–100% longer than the current documented longest outing, six days before racing. [NHS running-injury guidance](https://www.nhs.uk/live-well/exercise/knee-pain-and-other-running-injuries/) advises against running through pain.
