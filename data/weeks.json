@@ -218,54 +218,54 @@
   {
     "startDate": "2026-12-03",
     "endDate": "2026-12-09",
-    "title": "Taper and confirm race pace",
-    "target": "Three runs with a non-running day between them; no football. Distances are conditional on comfortable completion and recovery.",
-    "adjustment": "7 Dec: optional 5–7 km easy, prefer 5, cap 7 km or 55 min. Effort 2–3/10; conversation first, roughly 7:00–7:45/km or slower. Extend past 5 only if still easy and pain-free. No pace blocks or fast finish. Rest 8–9 Dec. Replaces earlier 7–8 Dec sessions; table distances are prior targets.",
+    "title": "Remaining from 7 December",
+    "target": "Remaining sessions from 7 Dec only. Completed Dec 3–5 runs stay in the log; these targets are not additional completed training.",
+    "adjustment": "7 Dec: optional 3–4 km very easy. Rest 8 Dec. 9 Dec: optional 2–3 km very easy only if recovered. Effort 2–3/10; conversation first, roughly 7:00–7:30/km or slower. No pace blocks or extra long run. Rest 10–12 Dec. This replaces all earlier race-week options.",
     "sessions": [
       {
         "kind": "Easy 1",
-        "minKm": 4,
-        "maxKm": 5,
-        "optional": false,
-        "paceMinSecondsPerKm": 400,
-        "paceMaxSecondsPerKm": 440,
-        "note": ""
+        "minKm": 3,
+        "maxKm": 4,
+        "optional": true,
+        "paceMinSecondsPerKm": 420,
+        "paceMaxSecondsPerKm": 450,
+        "note": "7 Dec only. Very easy, effort 2–3/10; finish fresh."
       },
       {
         "kind": "Easy 2",
-        "minKm": 4,
-        "maxKm": 5,
-        "optional": false,
-        "paceMinSecondsPerKm": 400,
-        "paceMaxSecondsPerKm": 440,
-        "note": "7 Dec override: optional 5–7 km easy, prefer 5; cap 7 km or 55 min. Effort 2–3/10; no faster blocks. Rest 8–9 Dec. Earlier table distances are prior targets."
+        "minKm": 2,
+        "maxKm": 3,
+        "optional": true,
+        "paceMinSecondsPerKm": 420,
+        "paceMaxSecondsPerKm": 450,
+        "note": "9 Dec only, if recovered. Very easy, effort 2–3/10."
       },
       {
         "kind": "Long easy",
-        "minKm": 7,
-        "maxKm": 8,
-        "optional": false,
-        "paceMinSecondsPerKm": 410,
-        "paceMaxSecondsPerKm": 460,
-        "note": "Earlier target only. No additional long run after the completed 5 Dec 10 km."
+        "minKm": 0,
+        "maxKm": 0,
+        "optional": true,
+        "paceMinSecondsPerKm": null,
+        "paceMaxSecondsPerKm": null,
+        "note": ""
       }
     ]
   },
   {
     "startDate": "2026-12-10",
     "endDate": "2026-12-13",
-    "title": "Race window",
-    "target": "Optional short easy run, rest, then the fixed 13 December event if ready.",
-    "adjustment": "Optional 2–3 km very easy on 10 Dec only if recovered. Rest 11–12 Dec; no football or heavy leg training. Race 13 Dec only if health and recovery support it. The time goal remains unconfirmed; do not start fast to bank time.",
+    "title": "Rest, then race",
+    "target": "No training runs on 10–12 Dec. Gentle normal movement only; the fixed 13 Dec event remains conditional on health and recovery.",
+    "adjustment": "Rest 10–12 Dec; gentle walking if comfortable. No extra shakeout, football or heavy leg training required. Race 13 Dec only if recovered and well; use a controlled effort supported by current training. The sub-6 goal remains unconfirmed.",
     "sessions": [
       {
         "kind": "Easy 1",
-        "minKm": 2,
-        "maxKm": 3,
+        "minKm": 0,
+        "maxKm": 0,
         "optional": true,
-        "paceMinSecondsPerKm": 410,
-        "paceMaxSecondsPerKm": 460,
-        "note": "10 Dec only, easy effort 2–3/10. Skip if tired or sore. Rest 11–12 Dec."
+        "paceMinSecondsPerKm": null,
+        "paceMaxSecondsPerKm": null,
+        "note": ""
       },
       {
         "kind": "Easy 2",

@@ -25,6 +25,7 @@
   for(const [i,w] of weeks.entries()){
    const row=el('tr');const window=el('th');window.scope='row';
    window.append(el('strong',date(w.startDate)+' – '+date(w.endDate)),el('small','Week '+(i+1)));
+   if(w.title==='Remaining from 7 December')window.append(el('small',w.title));
    row.append(window);
    w.sessions.forEach(session=>{
     const cell=el('td'),rest=session.maxKm===0;
@@ -35,8 +36,12 @@
     row.append(cell);
    });
    const core=w.sessions.filter(s=>!s.optional),extra=w.sessions.filter(s=>s.optional&&s.maxKm>0);
-   const totalCell=el('td');totalCell.append(el('span',i===7?'Decision pending':range(core.reduce((n,s)=>n+s.minKm,0),core.reduce((n,s)=>n+s.maxKm,0))));
-   if(extra.length)totalCell.append(el('small','+ '+range(extra.reduce((n,s)=>n+s.minKm,0),extra.reduce((n,s)=>n+s.maxKm,0))+' optional','session-optional'));
+   const totalCell=el('td');
+   if(!core.length&&extra.length)totalCell.append(el('span',range(extra.reduce((n,s)=>n+s.minKm,0),extra.reduce((n,s)=>n+s.maxKm,0))+' optional'));
+   else {
+    totalCell.append(el('span',i===7?'Decision pending':range(core.reduce((n,s)=>n+s.minKm,0),core.reduce((n,s)=>n+s.maxKm,0))));
+    if(extra.length)totalCell.append(el('small','+ '+range(extra.reduce((n,s)=>n+s.minKm,0),extra.reduce((n,s)=>n+s.maxKm,0))+' optional','session-optional'));
+   }
    row.append(totalCell);
    if(now>=w.startDate&&now<=w.endDate)row.className='current-week';
    $('plan-rows').append(row);
