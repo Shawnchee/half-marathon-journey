@@ -220,7 +220,7 @@
     "endDate": "2026-12-09",
     "title": "Taper and confirm race pace",
     "target": "Three runs with a non-running day between them; no football. Distances are conditional on comfortable completion and recovery.",
-    "adjustment": "7 Dec: optional 10 min easy, 2 × 1 min at 5:55/km with 2 min easy between, then 5–10 min easy. About 20–25 min total, max 4 km, only recovered and pain-free. Rest 8–9 Dec; this replaces the 8 Dec run. No extra long run. Earlier distances are prior targets.",
+    "adjustment": "7 Dec: optional 5–7 km easy, prefer 5, cap 7 km or 55 min. Effort 2–3/10; conversation first, roughly 7:00–7:45/km or slower. Extend past 5 only if still easy and pain-free. No pace blocks or fast finish. Rest 8–9 Dec. Replaces earlier 7–8 Dec sessions; table distances are prior targets.",
     "sessions": [
       {
         "kind": "Easy 1",
@@ -238,7 +238,7 @@
         "optional": false,
         "paceMinSecondsPerKm": 400,
         "paceMaxSecondsPerKm": 440,
-        "note": "7 Dec override: optional 20–25 min total, max 4 km, with just 2 × 1 min at 5:55/km. Rest 8–9 Dec; no additional 8 Dec run."
+        "note": "7 Dec override: optional 5–7 km easy, prefer 5; cap 7 km or 55 min. Effort 2–3/10; no faster blocks. Rest 8–9 Dec. Earlier table distances are prior targets."
       },
       {
         "kind": "Long easy",
